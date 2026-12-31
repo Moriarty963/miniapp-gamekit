@@ -1,0 +1,13 @@
+export type Insets = {top:number;right:number;bottom:number;left:number};
+export type Transport = 'telegram'|'browser'|'none';
+export type Viewport = {width:number;height:number;stableHeight:number;safeArea:Insets;contentSafeArea:Insets;fullscreen:boolean};
+export type JoystickValue = {x:number;y:number;magnitude:number};
+export declare function detectHost(win?: Window): Readonly<{telegram:boolean;platform:string;fullscreen:Transport}>;
+export declare function requestFullscreen(win?: Window): Promise<{requested:boolean;transport:Transport;reason?:'unsupported'|'rejected'}>;
+export declare function readViewport(win?:Window):Viewport;
+export declare function observeViewport(cb:(state:Viewport)=>void,win?:Window):()=>void;
+export declare function setViewportCSS(element:HTMLElement,state:Viewport):void;
+export declare function observeLifecycle(callbacks?:{onPause?:()=>void;onResume?:()=>void;onResetInput?:()=>void},win?:Window):{readonly paused:boolean;destroy():void};
+export declare function joystickVector(dx:number,dy:number,radius?:number,deadzone?:number):JoystickValue;
+export declare function createJoystick(element:HTMLElement,options?:{radius?:number;deadzone?:number;onChange?:(value:JoystickValue)=>void}): {readonly value:JoystickValue;reset():void;destroy():void};
+export declare function createFrameSampler(options?:{capacity?:number;longFrameMs?:number}): {tick(time:number):number|null;discardGap():void;reset():void;snapshot():{samples:number;fps:number;p50Ms:number;p95Ms:number;longFrames:number}};

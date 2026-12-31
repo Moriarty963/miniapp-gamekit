@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mini App Game Kit · demo</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px system-ui;background:#0b1524;color:#eef8ff}main{min-height:100vh;min-height:var(--mgk-stable-height,100dvh);display:flex;flex-direction:column;padding:max(16px,env(safe-area-inset-top),var(--mgk-safe-top,0px),var(--mgk-content-top,0px)) max(16px,env(safe-area-inset-right),var(--mgk-safe-right,0px),var(--mgk-content-right,0px)) max(16px,env(safe-area-inset-bottom),var(--mgk-safe-bottom,0px),var(--mgk-content-bottom,0px)) max(16px,env(safe-area-inset-left),var(--mgk-safe-left,0px),var(--mgk-content-left,0px));gap:16px;max-width:760px;margin:auto}h1{font-size:clamp(22px,6vw,36px);margin:0}p{color:#a6bbc9;margin:0;line-height:1.55}.stats{display:flex;flex-wrap:wrap;gap:12px;color:#90e8ca;font-variant-numeric:tabular-nums}button{border:1px solid #335767;border-radius:12px;background:#183c49;color:#fff;padding:12px;font:inherit;cursor:pointer}canvas{width:100%;height:auto;border-radius:16px;aspect-ratio:3/2;background:#172b3b;touch-action:none}.control{display:flex;align-items:center;justify-content:center;height:130px;border:1px solid #335767;background:#12273a;border-radius:16px;touch-action:none;user-select:none;position:relative}.ring{width:82px;height:82px;border:1px solid #4d8495;border-radius:50%;display:grid;place-items:center}.knob{height:28px;width:28px;border-radius:50%;background:#90e8ca}small{color:#9eafbf}
+</style></head>
+<body><main id="root"><h1>MiniApp GameKit</h1><p>Drag on the joystick to move your player. Switch away and return to check lifecycle recovery.</p>
+<div class="stats"><span id="fps">FPS —</span><span id="viewport">Viewport —</span><span id="state">Active</span></div>
+<canvas id="canvas" width="600" height="400" aria-label="Player movement demonstration"></canvas>
+<div class="control" id="pad" aria-label="Touch joystick"><div class="ring"><div id="knob" class="knob"></div></div></div>
+<button id="fullscreen">Request fullscreen</button><small id="status" role="status">No data is sent anywhere.</small>
+</main><script type="module" src="./demo.js"></script></body></html>

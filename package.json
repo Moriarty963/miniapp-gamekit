@@ -1,0 +1,41 @@
+{
+  "name": "miniapp-gamekit",
+  "version": "0.1.0",
+  "description": "Dependency-free browser and Telegram Mini App game runtime helpers",
+  "type": "module",
+  "license": "MIT",
+  "main": "./src/index.js",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    }
+  },
+  "types": "./src/index.d.ts",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/index.js"
+  },
+  "keywords": [
+    "telegram",
+    "mini-app",
+    "games",
+    "mobile",
+    "pointer",
+    "viewport"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Moriarty963/miniapp-gamekit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Moriarty963/miniapp-gamekit/issues"
+  },
+  "homepage": "https://github.com/Moriarty963/miniapp-gamekit#readme"
+}
