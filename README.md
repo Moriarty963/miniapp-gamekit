@@ -2,6 +2,8 @@
 
 Small, framework-independent runtime helpers for mobile web games and Telegram Mini Apps. **Experimental v0.1.0**. No runtime dependencies, tracking, network requests or credentials required. Runs outside Telegram; it doesn't replace the official WebApp SDK.
 
+**[Try the live browser demo](https://moriarty963.github.io/miniapp-gamekit/demo/)** — move the marker using the joystick and inspect live frame timing.
+
 ## Why
 A browser game often needs reliable viewport and safe-area sizing, graceful fullscreen support, input cancellation when a mobile app loses visibility, and actionable frame timing. This package provides focused modules to handle that UI plumbing independently of Three.js, Babylon.js or Canvas.
 
